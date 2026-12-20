@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ساوورا",
+    "slug": "savora",
+    "version": "0.1.0",
+    "scheme": "savora",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", "expo-secure-store", "expo-sqlite"],
+    "android": {
+      "package": "com.savora.app",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+      "adaptiveIcon": { "backgroundColor": "#FAF7F0" }
+    },
+    "extra": { "apiBaseUrl": "https://YOUR-BACKEND-URL", "eas": { "projectId": "" } }
+  }
+}
